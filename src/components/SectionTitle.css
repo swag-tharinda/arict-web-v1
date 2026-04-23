@@ -1,0 +1,35 @@
+.section-title-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 60px auto 40px;
+}
+
+.section-title {
+  display: inline-block;
+  font-size: 2.2rem;
+  font-weight: 500;
+}
+
+.highlight-bg {
+  background-color: var(--color-accent);
+  padding: 0 10px;
+  border-radius: 6px;
+}
+
+.section-description {
+  max-width: 500px;
+  font-size: 1rem;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .section-title-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .section-description {
+    margin: 0 auto;
+  }
+}

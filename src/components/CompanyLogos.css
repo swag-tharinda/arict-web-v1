@@ -1,0 +1,35 @@
+.company-logos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 40px 0;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.company-logos:hover {
+  opacity: 1;
+}
+
+.logo-item {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #333;
+}
+
+.logo-amazon { font-family: Arial, sans-serif; }
+.logo-dribbble { font-family: 'Brush Script MT', cursive; font-style: italic; }
+.logo-hubspot { font-family: 'Trebuchet MS', sans-serif; font-weight: 800; }
+.logo-notion { font-family: serif; }
+.logo-netflix { font-family: 'Arial Black', sans-serif; letter-spacing: 2px; }
+.logo-zoom { font-family: 'Helvetica Neue', sans-serif; font-weight: bold; border-radius: 10px; }
+
+@media (max-width: 768px) {
+  .company-logos {
+    justify-content: center;
+  }
+}
